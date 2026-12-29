@@ -1,4 +1,5 @@
 .env
 node_modules/
 out/
+.bot-*
 __pycache__/
